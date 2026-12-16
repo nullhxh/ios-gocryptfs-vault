@@ -20,7 +20,7 @@ Vaults made here open with desktop `gocryptfs` and the other way round.
 
 ## Build
 
-GitHub Actions builds an unsigned `ios-gocryptfs-vault.ipa` on every push (`build.sh`, no Xcode project).
+GitHub Actions builds an unsigned `ios-gocryptfs-vault.ipa` on every push (`build.sh`, no Xcode project). After a successful build on `main`, the older `.ipa` files are deleted.
 
     gh workflow run build.yml -f runner=macos-26
     gh run watch
